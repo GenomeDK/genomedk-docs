@@ -15,7 +15,8 @@
         </div>
         {% if page.extra.illustration %}
         <div class="news-illustration centered">
-            <img src="{{ page.path }}/{{ page.extra.illustration }}" />
+            {% set image = resize_image(path=page.colocated_path ~ page.extra.illustration, width=1200, op="fit_width", format="webp", quality=75) %}
+            <img src="{{ image.url }}" />
         </div>
         {% endif %}
         <div class="prose prose-container">

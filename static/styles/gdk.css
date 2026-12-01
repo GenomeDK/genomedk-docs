@@ -1,34 +1,17 @@
 @charset "utf-8";
 
-@layer reset, base, utils, components;
+@layer reset, base, components, utils;
 
-@import "reset.css";
-
-@import "components/prose.css";
-@import "components/button.css";
-@import "components/prices.css";
-@import "components/metrics.css";
-@import "components/header.css";
-@import "components/footer.css";
-@import "components/newsstand.css";
-@import "components/landing.css";
-@import "components/docs.css";
-
-@font-face {
-    font-family: "AUPassata";
-    src: url("/assets/aupassata_rg-webfont.woff2") format("woff2");
-    font-weight: 400;
-    font-style: normal;
-    font-display: block;
-}
-
-@font-face {
-    font-family: "AUPassata";
-    src: url("/assets/aupassata_bold-webfont.woff2") format("woff2");
-    font-weight: 600;
-    font-style: normal;
-    font-display: block;
-}
+@import url("reset.css");
+@import url("components/prose.css");
+@import url("components/button.css");
+@import url("components/prices.css");
+@import url("components/metrics.css");
+@import url("components/header.css");
+@import url("components/footer.css");
+@import url("components/newsstand.css");
+@import url("components/landing.css");
+@import url("components/docs.css");
 
 @layer base {
     :root {

@@ -9,7 +9,8 @@
         <article>
             <div class="news-illustration">
                 {% if page.extra.illustration %}
-                    <img src="{{ page.path }}/{{ page.extra.illustration }}" />
+                    {% set image = resize_image(path=page.colocated_path ~ "/" ~ page.extra.illustration, width=400, op="fit_width", format="webp", quality=75) %}
+                    <img src="{{ image.url }}" />
                 {% endif %}
             </div>
             <div class="news-body flow-half">
