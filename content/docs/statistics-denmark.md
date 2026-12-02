@@ -1,10 +1,14 @@
 ---
-title: Accessing data from Denmark Statistics
+title: Accessing data from Statistics Denmark
+weight: 120
+extra:
+  menu_category: special services
 ---
 
 # Introduction and limitations
 
-The DST zone on GenomeDK is a closed zone configured to comply with DST requirements. This means:
+The DST zone on GenomeDK is a closed zone configured to comply with DST 
+requirements. This means:
 
 * The zone can only be accessed through DST's remote desktop. This
   means that you will be connecting to GenomeDK through two virtual desktops
@@ -21,7 +25,7 @@ The DST zone on GenomeDK is a closed zone configured to comply with DST requirem
 
 Be aware that your own data is not allowed to be copied directly into your
 project folder in the DST zone. Thus, you cannot join your DST data set with
-other datasets.
+other datasets. This is not a technical restriction, but a requirement from DST.
 
 # Requesting a user
 
@@ -33,7 +37,8 @@ zone. Then fill out and submit the form. Remember to note your DST project ID in
 the "Reason" field. You'll receive an e-mail when your account has been approved
 and created.
 
-Users are project-specific, so you must request a user for each project you wish to access.
+Users are project-specific, so you must request a user for each project you wish 
+to access.
 
 # Logging in
 
@@ -42,9 +47,10 @@ To log in, you must use your DST credentials to access
 DST. Please contact DST support if you have any doubts or issues accessing the
 remote desktop.
 
-Once logged in, open a browser (Microsoft Edge or Google Chrome) and enter the address XXXYYYZZZ. This will take you to GenomeDK's remote desktop
-solution where you can log in with your GenomeDK credentials (username and
-password from when you requested your user).
+Once logged in, you should see a "GenomeDK" shortcut on the desktop. Clicking 
+this will take you to GenomeDK's remote desktop solution where you can log in 
+with your GenomeDK credentials (username and password from when you requested 
+your user).
 
 # Initial project setup
 
@@ -76,7 +82,8 @@ Note that only the project owner can link a project folder to a DST project.
 
 # Joining a project
 
-If you need to access a project folder that has been linked to a DST project, you must also request a user for the DST zone (see the first section).
+If you need to access a project folder that has been linked to a DST project, 
+you must also request a user for the DST zone (see the first section).
 
 When created, you can "join" a linked project folder using:
 
@@ -116,6 +123,16 @@ process. So first you will have to upload the file to your working area at DST:
 
 After this, the process is the same as for a normal DST project.
 
+# Returning data to DST
+
+Data can be uploaded to DST using...
+
+# Exporting data out of the zone
+
+To export data, the files in question must first be returned to DST (see the
+above section). It must then go through the normal DST procedures for data
+exports.
+
 # Frequently asked questions
 
 ## When can I request a user on GenomeDK?
@@ -125,10 +142,6 @@ You can request a user on GenomeDK as soon as you've received a DST project ID.
 ## When can I request a project folder on GenomeDK?
 
 You can request a project folder as soon as your user has been created. However, the project folder can only be linked to your DST project once you've received both a DST project ID and access identifier, and when GenomeDK has been informed about the creation of your project.
-
-## How do I export data from the DST zone?
-
-???
 
 ## Do I need a data processing agreement with you?
 
