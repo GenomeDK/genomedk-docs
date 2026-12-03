@@ -215,6 +215,78 @@ When you're done transferring files, you can exit the session with:
 lftp> bye
 ```
 
+# Transferring data to/from the O-drive (AU-only)
+
+You may access your data on the AU IT-managed O-drive storage solution from
+GenomeDK. From the (open) frontend, you can connect with:
+
+```bash
+$ smbclient //uni.au.dk/dfs -U auXXX@uni.au.dk
+```
+
+Replace `XXX` with the digits from your AU ID. You will be asked for your
+password and will then get a prompt like this:
+
+```bash
+smb: \>
+```
+
+From here, you can use a number of commands to traverse and fetch your files:
+
+```bash
+ls                                  # list contents of remote directory
+cd "SomeDirectory"                  # change remote directory
+lcd /faststorage/project/MyProject  # change the local directory
+get report.pdf                      # download one file to the current directory
+get report.pdf /tmp/r.pdf           # download to a specific local path
+put notes.txt                       # upload notes.txt
+mkdir newfolder                     # make new directory on the remote
+rename old.txt new.txt              # rename old.txt to new.txt on the remote
+exit                                # exit the interactive session   
+```
+
+To download a whole directory from the O-drive, you must first set:
+
+```bash
+prompt OFF
+recurse ON
+```
+
+Then to download a directory from the O-drive to GenomeDK:
+
+```bash
+lcd /faststorage/project/MyProject/data/
+cd "ImportantData/RawFiles"
+mget *
+```
+
+To upload a directory from GenomeDK to the O-drive:
+
+```bash
+lcd /faststorage/project/MyProject/data/
+cd "ImportantData/NewFiles"
+mput *
+```
+
+If you wish to automate transfers, you need to put your credentials into a file.
+Create a new file at `.smbcred` in your home folder and put this in it:
+
+```
+username=auXXX
+password=mypassword
+domain=UNI
+```
+
+Then run `chmod 600 ~/.smbcred`.
+
+You can then pass your credentials to `smbclient` with `-A` and provide the list
+of commands with `-c`
+
+```bash
+$ smbclient //uni.au.dk/dfs -A ~/.smbcred \
+  -c 'prompt OFF; recurse ON; cd "SomeDirectory"; lcd /local/dest; mget *'
+```
+
 # Using the data lock {#using_the_data_lock}
 
 The data lock is used in closed zones, where data cannot be transferred out of
