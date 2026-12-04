@@ -22,6 +22,9 @@ extra:
         - name: Samuele Soraggi
           title: Special consultant
           email: samuele@genome.au.dk
+        - name: Thamizhdhasan Selvaraj
+          title: System administrator
+          email: thami@genome.au.dk
     workshops:
         -   March 5, 2024, "Linux basics", "Project organization",
             "Managing software with Conda", "Overview of gwf", (Samuele Soraggi), Department of
