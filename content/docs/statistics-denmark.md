@@ -32,10 +32,10 @@ other datasets. This is not a technical restriction, but a requirement from DST.
 To get started, you must request a user in the DST zone.
 
 Go to the [user request
-form](https://console.genome.au.dk/user-requests/create/) and pick the "DST"
-zone. Then fill out and submit the form. Remember to note your DST project ID in
-the "Reason" field. You'll receive an e-mail when your account has been approved
-and created.
+form](https://console.genome.au.dk/user-requests/create/) and pick the 
+"Statistics Denmark" zone. Then fill out and submit the form. Remember to **note 
+your DST project ID** in the "Reason" field. You'll receive an e-mail when your 
+account has been approved and created.
 
 Users are project-specific, so you must request a user for each project you wish 
 to access.
@@ -51,6 +51,11 @@ Once logged in, you should see a "GenomeDK" shortcut on the desktop. Clicking
 this will take you to GenomeDK's remote desktop solution where you can log in 
 with your GenomeDK credentials (username and password from when you requested 
 your user).
+
+{% note() %}
+The browser will show an "Invalid certificate" warning, which you can safely
+ignore.
+{% end %}
 
 # Initial project setup
 
@@ -71,7 +76,8 @@ command to request a project folder:
 ```
 
 When the project folder has been approved and created, it must be linked to the
-DST project ID that DST has given you. To link your project folder to a DST project, run:
+DST project ID that DST has given you. To link your project folder to a DST 
+project, run:
 
 ```bash
 [fe-dst-01]$ gdk-dst-project-link my-project 1234567 verysecretsecret
@@ -114,18 +120,14 @@ This will list a delivery ID and file ID that you can use to retrieve the file:
 The retrieved file will be put in a read-only directory under your project
 folder called "dst".
 
-When you need to get data out, it must go through DST's usual verification
-process. So first you will have to upload the file to your working area at DST:
+# Returning data to DST
+
+You can upload data/results back to DST, e.g. if you wish to continue working
+on the data in the DDV environment:
 
 ```bash
 [fe-dst-01]$ gdk-dst-file-upload myresult.tar.gz
 ```
-
-After this, the process is the same as for a normal DST project.
-
-# Returning data to DST
-
-Data can be uploaded to DST using...
 
 # Exporting data out of the zone
 
@@ -150,3 +152,9 @@ regulated by a data processing agreement between DST and GenomeDK.
 
 You will have to sign a data processing agreement with DST, where you are the
 data controller and DST is the data processor.
+
+## What does it cost?
+
+You will be billed for the compute, storage, and backup used by your DST 
+projects, like any other project on GenomeDK. As usual, we do not charge for 
+support, or user and project creation.
